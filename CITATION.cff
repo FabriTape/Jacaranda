@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Jacarandá - Análisis de espectros de emisión atómica y error sistemático"
+type: software
+authors:
+  - given-names: Fabrizio
+    family-names: B.
+    alias: FabriTape
+repository-code: "https://github.com/FabriTape/Jacaranda"
+url: "https://github.com/FabriTape/Jacaranda"
+license: MIT
+date-released: "2025-09-06"
